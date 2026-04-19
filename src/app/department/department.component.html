@@ -1,0 +1,45 @@
+
+<div class="container-fluid">
+    <div class="input-group">
+        <input type="search" class="form-control rounded" placeholder="Enter Department Name" aria-label="Search"
+        [(ngModel)]="searchData" aria-describedby="search-addon" />
+    </div>
+    </div>
+    
+
+    <div class="container tbContainer">
+    
+        
+        <table class="table table-bordered border-info poppins-regular">
+    
+            <thead class="thead-dark">
+                <tr>
+                    <th scope="col">Department Id</th>
+                    <th scope="col">Deprtment Name</th>
+                    <th scope="col">No. Of Managers</th>
+                    <th scope="col">No. Of Tech Leads</th>
+                    <th scope="col">No. Of Developers</th>
+                    <th scope="col">No. Of QA</th>
+                    <th scope="col">No. Of Buffers</th>
+                    <th scope="col">Total</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+                <ng-container *ngIf="deptData">
+                <tr *ngFor="let dept of deptData | search : searchData : false; let i = index">
+                    <th scope="row">{{dept.departmentID}}</th>
+                    <td>{{dept.departmentName}}</td>
+                    <td>{{dept.Managers}}</td>
+                    <td>{{dept.TechLeads}}</td>
+                    <td>{{dept.Developers}}</td>
+                    <td>{{dept.qa}}</td>
+                    <td>{{dept.buffers}}</td>
+                    <td> {{deptTotal[i]}} </td>
+                </tr>
+            </ng-container>
+            </tbody>
+            
+        </table>
+    
+    </div>

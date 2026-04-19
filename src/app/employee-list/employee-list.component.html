@@ -1,0 +1,42 @@
+
+<div class="container-fluid">
+<div class="input-group">
+    <input type="search" class="form-control rounded" placeholder="Enter Name to Search" aria-label="Search"
+    [(ngModel)]="searchData" aria-describedby="search-addon" />
+</div>
+</div>
+
+
+<div class="container tbContainer">
+
+    
+    <table class="table table-bordered border-info poppins-regular">
+
+        <thead class="thead-dark">
+            <tr>
+                <th scope="col">Emp Id</th>
+                <th scope="col">Emp Name</th>
+                <th scope="col">Emp Address</th>
+                <th scope="col">Emp Salary</th>
+                <th scope="col">Emp Department</th>
+                <th scope="col">Emp Attendance</th>
+            </tr>
+        </thead>
+        <tbody>
+
+            <ng-container *ngIf="empData">
+            <tr *ngFor="let emp of empData | search : searchData : true" [ngClass]="{'table-danger': emp.empAttendance <=10,
+        'redColor':emp.empAttendance <=10 }">
+                <th scope="row">{{emp.empID}}</th>
+                <td>{{emp.empName}}</td>
+                <td>{{emp.empAddress}}</td>
+                <td>{{emp.empSalary}}</td>
+                <td>{{emp.empDepartment}}</td>
+                <td>{{emp.empAttendance}}</td>
+            </tr>
+        </ng-container>
+        </tbody>
+        
+    </table>
+
+</div>

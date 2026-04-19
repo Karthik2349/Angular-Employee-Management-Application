@@ -1,0 +1,23 @@
+.tbContainer
+{
+    margin: auto;
+    padding: 5%;
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  .redColor
+  {
+    color: red !important;
+  }
+
+  .input-group
+  {
+    padding-left: 70%;
+    padding-top: 3%;
+  }
+  

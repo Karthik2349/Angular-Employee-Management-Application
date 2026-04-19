@@ -1,0 +1,165 @@
+{
+  "employees": [
+    {
+      "empID": "1",
+      "empName": "Harsha",
+      "empAddress": "Hyderabad",
+      "empDepartment": "BFSI West",
+      "empSalary": "45000",
+      "empAttendance": 20
+    },
+    {
+      "empID": "2",
+      "empName": "Karthik",
+      "empAddress": "Banglore",
+      "empDepartment": "BFSI East",
+      "empSalary": "10000",
+      "empAttendance": 10
+    },
+    {
+      "empID": "3",
+      "empName": "Vinay",
+      "empAddress": "Warangal",
+      "empDepartment": "AI",
+      "empSalary": "48000",
+      "empAttendance": 35
+    },
+    {
+      "empID": "4",
+      "empName": "Dhikshith",
+      "empAddress": "Hyderabad",
+      "empDepartment": "Cyber Security",
+      "empSalary": "48000",
+      "empAttendance": 35
+    },
+    {
+      "empID": "5",
+      "empName": "Krupa",
+      "empAddress": "Hyderabad",
+      "empDepartment": "R&D",
+      "empSalary": "28000",
+      "empAttendance": 5
+    },
+    {
+      "empID": "6",
+      "empName": "Naveen",
+      "empAddress": "Banglore",
+      "empDepartment": "Financial",
+      "empSalary": "28000",
+      "empAttendance": 90
+    }
+  ],
+  "financials": [
+    {
+      "departmentID": 1,
+      "departmentName": "BFSI East",
+      "expenditures": {
+        "Loan": 120000,
+        "Maintainence": 750000,
+        "Welfare": 450000,
+        "Trainings": 250000,
+        "Miscellaneous": 100000
+      }
+    },
+    {
+      "departmentID": 2,
+      "departmentName": "BFSI West",
+      "expenditures": {
+        "Loan": 210000,
+        "Maintainence": 570000,
+        "Welfare": 540000,
+        "Trainings": 255000,
+        "Miscellaneous": 111000
+      }
+    },
+    {
+      "departmentID": 3,
+      "departmentName": "R&D",
+      "expenditures": {
+        "Loan": 900000,
+        "Maintainence": 750000,
+        "Welfare": 340000,
+        "Trainings": 821000,
+        "Miscellaneous": 567000
+      }
+    },
+    {
+      "departmentID": 4,
+      "departmentName": "AI",
+      "expenditures": {
+        "Loan": 600000,
+        "Maintainence": 180000,
+        "Welfare": 360000,
+        "Trainings": 15000,
+        "Miscellaneous": 58000
+      }
+    },
+    {
+      "departmentID": 5,
+      "departmentName": "Cyber Security",
+      "expenditures": {
+        "Loan": 400000,
+        "Maintainence": 230000,
+        "Welfare": 450000,
+        "Trainings": 360000,
+        "Miscellaneous": 89000
+      }
+    }
+    
+  ],
+
+    "departments": [
+      {
+        "departmentID": 1,
+        "departmentName": "BFSI East",
+        "Managers":10,
+        "TechLeads": 20,
+        "Developers": 70,
+        "qa": 100,
+        "buffers": 20
+
+      },
+      {
+        "departmentID": 2,
+        "departmentName": "BFSI West",
+        "Managers":30,
+        "TechLeads": 45,
+        "Developers": 60,
+        "qa": 50,
+        "buffers": 8
+
+      },
+      {
+        "departmentID": 3,
+        "departmentName": "R&D",
+        "Managers":17,
+        "TechLeads": 12,
+        "Developers": 52,
+        "qa": 98,
+        "buffers": 5
+
+      },
+      {
+        "departmentID": 4,
+        "departmentName": "AI",
+       "Managers":23,
+        "TechLeads": 13,
+        "Developers": 80,
+        "qa": 110,
+        "buffers": 11
+
+      },
+      {
+        "departmentID": 5,
+        "departmentName": "Cyber Security",
+        "Managers":26,
+        "TechLeads": 10,
+        "Developers": 90,
+        "qa": 100,
+        "buffers": 10
+
+      }
+
+    ]
+  
+}
